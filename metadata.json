@@ -1,0 +1,8 @@
+
+{
+  "name": "ElevateAI Interviewer",
+  "description": "A professional AI-powered English job interviewer that simulates realistic recruitment scenarios with live voice interaction and detailed feedback reports.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
